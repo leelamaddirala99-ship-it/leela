@@ -1,0 +1,1201 @@
+/* Google Font */
+/*=========================================
+    GOOGLE FONT
+=========================================*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/*=========================================
+      RESET
+=========================================*/
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+background:linear-gradient(-45deg,#070011,#18002f,#2d0055,#130021);
+background-size:400% 400%;
+animation:bgAnimation 12s ease infinite;
+overflow-x:hidden;
+color:white;
+min-height:100vh;
+
+}
+
+/*=========================================
+      BACKGROUND ANIMATION
+=========================================*/
+
+@keyframes bgAnimation{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}
+
+/*=========================================
+      FLOATING HEARTS
+=========================================*/
+
+.heart-container{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+overflow:hidden;
+z-index:-2;
+
+}
+
+.heart-container span{
+
+position:absolute;
+bottom:-100px;
+font-size:24px;
+animation:heartFloat linear infinite;
+opacity:.8;
+
+}
+
+.heart-container span:nth-child(1){
+
+left:5%;
+animation-duration:9s;
+
+}
+
+.heart-container span:nth-child(2){
+
+left:15%;
+animation-duration:11s;
+
+}
+
+.heart-container span:nth-child(3){
+
+left:25%;
+animation-duration:8s;
+
+}
+
+.heart-container span:nth-child(4){
+
+left:35%;
+animation-duration:12s;
+
+}
+
+.heart-container span:nth-child(5){
+
+left:45%;
+animation-duration:10s;
+
+}
+
+.heart-container span:nth-child(6){
+
+left:55%;
+animation-duration:13s;
+
+}
+
+.heart-container span:nth-child(7){
+
+left:65%;
+animation-duration:9s;
+
+}
+
+.heart-container span:nth-child(8){
+
+left:75%;
+animation-duration:11s;
+
+}
+
+.heart-container span:nth-child(9){
+
+left:85%;
+animation-duration:8s;
+
+}
+
+.heart-container span:nth-child(10){
+
+left:95%;
+animation-duration:12s;
+
+}
+
+@keyframes heartFloat{
+
+0%{
+
+transform:translateY(0) rotate(0deg) scale(.6);
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120vh) rotate(360deg) scale(1.4);
+opacity:0;
+
+}
+
+}
+
+/*=========================================
+       STARS
+=========================================*/
+
+.stars{
+
+position:fixed;
+width:100%;
+height:100%;
+background:url("https://www.transparenttextures.com/patterns/stardust.png");
+opacity:.18;
+z-index:-3;
+animation:starsMove 70s linear infinite;
+
+}
+
+@keyframes starsMove{
+
+0%{
+transform:translateY(0);
+}
+
+100%{
+transform:translateY(-900px);
+}
+
+}
+
+/*=========================================
+        NAVBAR
+=========================================*/
+
+nav{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(20px);
+border-bottom:1px solid rgba(255,255,255,.15);
+z-index:999;
+
+}
+
+nav h2{
+
+font-size:30px;
+font-weight:700;
+color:#ff9cff;
+
+}
+
+nav ul{
+
+display:flex;
+list-style:none;
+gap:35px;
+
+}
+
+nav ul li{
+
+list-style:none;
+
+}
+
+nav ul li a{
+
+color:white;
+text-decoration:none;
+font-size:17px;
+transition:.3s;
+
+}
+
+nav ul li a:hover{
+
+color:#ff9cff;
+
+}
+
+/*=========================================
+       HERO SECTION
+=========================================*/
+
+.hero{
+
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+
+}
+
+.hero h1{
+
+font-size:65px;
+background:linear-gradient(90deg,#ffffff,#ff8de8,#b46dff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+margin-bottom:20px;
+
+}
+
+.hero p{
+
+max-width:750px;
+line-height:35px;
+font-size:20px;
+color:#dddddd;
+margin-bottom:35px;
+
+}
+
+/*=========================================
+       BUTTON
+=========================================*/
+
+.hero button{
+
+padding:16px 45px;
+border:none;
+border-radius:50px;
+cursor:pointer;
+font-size:18px;
+font-weight:600;
+background:linear-gradient(45deg,#ff4fd8,#7b5cff);
+color:white;
+transition:.4s;
+box-shadow:0 0 20px rgba(255,0,255,.4);
+
+}
+
+.hero button:hover{
+
+transform:translateY(-6px) scale(1.05);
+box-shadow:0 0 35px rgba(255,0,255,.7);
+
+}
+/*=========================================
+         PREMIUM GLASS CARDS
+=========================================*/
+
+.cards{
+display:flex;
+justify-content:center;
+align-items:center;
+flex-wrap:wrap;
+gap:35px;
+padding:90px 8%;
+}
+
+.card{
+width:320px;
+padding:35px;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(20px);
+border-radius:25px;
+border:1px solid rgba(255,255,255,.15);
+transition:.5s;
+position:relative;
+overflow:hidden;
+}
+
+.card::before{
+content:"";
+position:absolute;
+top:-100%;
+left:-100%;
+width:250%;
+height:250%;
+background:linear-gradient(
+45deg,
+transparent,
+rgba(255,255,255,.18),
+transparent);
+transform:rotate(35deg);
+transition:.8s;
+}
+
+.card:hover::before{
+left:100%;
+}
+
+.card:hover{
+transform:translateY(-12px);
+box-shadow:0 0 35px rgba(255,0,255,.4);
+}
+
+.card h2{
+color:#ff9cff;
+font-size:28px;
+margin-bottom:15px;
+}
+
+.card p{
+color:#ddd;
+line-height:30px;
+font-size:17px;
+}
+
+/*=========================================
+       SECTION TITLE
+=========================================*/
+
+.section-title{
+text-align:center;
+font-size:50px;
+margin:70px 0;
+color:#fff;
+text-shadow:0 0 15px #ff4fd8;
+}
+
+/*=========================================
+        MEMORIES SECTION
+=========================================*/
+
+.memories{
+padding:120px 8%;
+}
+
+.memories h1{
+text-align:center;
+font-size:55px;
+margin-bottom:20px;
+color:#fff;
+}
+
+.memories-subtitle{
+text-align:center;
+color:#ddd;
+font-size:18px;
+margin-bottom:60px;
+}
+
+/*=========================================
+          TIMELINE
+=========================================*/
+
+.timeline{
+position:relative;
+max-width:1000px;
+margin:auto;
+}
+
+.timeline::before{
+content:"";
+position:absolute;
+left:50%;
+width:4px;
+height:100%;
+background:linear-gradient(#ff4fd8,#7b5cff);
+transform:translateX(-50%);
+}
+
+.timeline-item{
+position:relative;
+width:45%;
+padding:25px;
+margin-bottom:50px;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(18px);
+border-radius:20px;
+border:1px solid rgba(255,255,255,.15);
+transition:.5s;
+}
+
+.timeline-item:nth-child(odd){
+left:0;
+}
+
+.timeline-item:nth-child(even){
+left:55%;
+}
+
+.timeline-item:hover{
+transform:translateY(-10px);
+box-shadow:0 0 30px rgba(255,0,255,.35);
+}
+
+.timeline-item::before{
+content:"💜";
+position:absolute;
+width:45px;
+height:45px;
+background:white;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:22px;
+top:35px;
+}
+
+.timeline-item:nth-child(odd)::before{
+right:-70px;
+}
+
+.timeline-item:nth-child(even)::before{
+left:-70px;
+}
+
+.timeline-item h2{
+color:#ff9cff;
+margin-bottom:15px;
+font-size:28px;
+}
+
+.timeline-item p{
+line-height:30px;
+color:#eee;
+}
+
+/*=========================================
+        MEMORY QUOTE
+=========================================*/
+
+.memory-quote{
+width:90%;
+max-width:900px;
+margin:80px auto;
+padding:40px;
+background:rgba(255,255,255,.08);
+border-radius:20px;
+backdrop-filter:blur(20px);
+text-align:center;
+font-size:24px;
+font-style:italic;
+color:white;
+box-shadow:0 0 20px rgba(255,0,255,.2);
+}
+
+/*=========================================
+         NEXT BUTTON
+=========================================*/
+
+.next-btn{
+text-align:center;
+margin-top:50px;
+}
+
+.next-btn button{
+padding:16px 45px;
+border:none;
+border-radius:50px;
+background:linear-gradient(45deg,#ff4fd8,#7b5cff);
+color:white;
+font-size:18px;
+cursor:pointer;
+transition:.4s;
+}
+
+.next-btn button:hover{
+transform:scale(1.08);
+box-shadow:0 0 30px rgba(255,0,255,.45);
+}
+/*=========================================
+          LETTER PAGE
+=========================================*/
+
+.letter-section{
+padding:120px 8%;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.letter-card{
+max-width:900px;
+width:100%;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(20px);
+border-radius:25px;
+padding:50px;
+border:1px solid rgba(255,255,255,.15);
+box-shadow:0 0 25px rgba(255,0,255,.25);
+transition:.5s;
+}
+
+.letter-card:hover{
+transform:translateY(-8px);
+box-shadow:0 0 40px rgba(255,0,255,.45);
+}
+
+.letter-card h1{
+text-align:center;
+font-size:45px;
+color:#ff9cff;
+margin-bottom:25px;
+}
+
+.letter-card p{
+font-size:18px;
+line-height:38px;
+color:#eee;
+}
+
+/*=========================================
+          GALLERY
+=========================================*/
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+padding:100px 8%;
+}
+
+.gallery img{
+width:100%;
+height:320px;
+object-fit:cover;
+border-radius:20px;
+cursor:pointer;
+transition:.5s;
+border:2px solid rgba(255,255,255,.15);
+}
+
+.gallery img:hover{
+transform:scale(1.08);
+box-shadow:0 0 35px rgba(255,0,255,.45);
+}
+
+/*=========================================
+        SURPRISE PAGE
+=========================================*/
+
+.surprise{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+padding:100px 20px;
+text-align:center;
+}
+
+.surprise h1{
+font-size:55px;
+margin-bottom:20px;
+color:#fff;
+text-shadow:0 0 20px #ff4fd8;
+}
+
+.surprise p{
+font-size:20px;
+color:#ddd;
+margin-bottom:30px;
+}
+
+/*=========================================
+         GIFT BOX
+=========================================*/
+
+.gift{
+font-size:120px;
+cursor:pointer;
+animation:giftBounce 2s infinite;
+transition:.4s;
+}
+
+.gift:hover{
+transform:scale(1.15) rotate(10deg);
+}
+
+@keyframes giftBounce{
+
+0%,100%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-18px);
+}
+
+}
+
+/*=========================================
+        MESSAGE BOX
+=========================================*/
+
+.message{
+display:none;
+margin-top:40px;
+max-width:700px;
+padding:35px;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(20px);
+border-radius:25px;
+border:1px solid rgba(255,255,255,.15);
+box-shadow:0 0 25px rgba(255,0,255,.3);
+}
+
+.message h2{
+color:#ff9cff;
+margin-bottom:20px;
+font-size:35px;
+}
+
+.message p{
+line-height:35px;
+font-size:18px;
+color:#eee;
+}
+
+/*=========================================
+          HEART BEAT
+=========================================*/
+
+.heartbeat{
+animation:heartbeat 1.4s infinite;
+}
+
+@keyframes heartbeat{
+
+0%{
+transform:scale(1);
+}
+
+25%{
+transform:scale(1.08);
+}
+
+50%{
+transform:scale(.95);
+}
+
+75%{
+transform:scale(1.1);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+/*=========================================
+            FOOTER
+=========================================*/
+
+footer{
+padding:35px;
+text-align:center;
+background:rgba(255,255,255,.05);
+margin-top:80px;
+color:#ddd;
+font-size:18px;
+border-top:1px solid rgba(255,255,255,.1);
+}
+
+footer span{
+color:#ff8de8;
+font-weight:bold;
+}
+/*=========================================
+          SORRY PAGE
+=========================================*/
+
+.sorry-section{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:120px 20px;
+}
+
+.sorry-card{
+width:90%;
+max-width:850px;
+padding:50px;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(20px);
+border-radius:25px;
+border:1px solid rgba(255,255,255,.15);
+text-align:center;
+box-shadow:0 0 30px rgba(255,0,255,.25);
+transition:.5s;
+}
+
+.sorry-card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 45px rgba(255,0,255,.45);
+}
+
+.sorry-card h1{
+font-size:50px;
+color:#ff9cff;
+margin-bottom:25px;
+}
+
+.sorry-card p{
+font-size:19px;
+line-height:36px;
+color:#eee;
+}
+
+.sorry-btn{
+margin-top:25px;
+padding:15px 45px;
+border:none;
+border-radius:50px;
+background:linear-gradient(45deg,#ff4fd8,#7b5cff);
+color:white;
+font-size:18px;
+cursor:pointer;
+transition:.4s;
+}
+
+.sorry-btn:hover{
+transform:scale(1.08);
+box-shadow:0 0 35px rgba(255,0,255,.5);
+}
+
+/*=========================================
+          MUSIC BUTTON
+=========================================*/
+
+.music-btn{
+position:fixed;
+bottom:20px;
+right:20px;
+padding:15px 22px;
+border:none;
+border-radius:50px;
+background:linear-gradient(45deg,#ff4fd8,#7b5cff);
+color:white;
+font-size:16px;
+cursor:pointer;
+z-index:999;
+box-shadow:0 0 25px rgba(255,0,255,.35);
+transition:.4s;
+}
+
+.music-btn:hover{
+transform:scale(1.08);
+}
+
+/*=========================================
+          NEON TEXT
+=========================================*/
+
+.neon{
+color:white;
+text-shadow:
+0 0 10px #ff4fd8,
+0 0 20px #ff4fd8,
+0 0 40px #ff4fd8,
+0 0 60px #7b5cff;
+}
+
+/*=========================================
+         BLUR CIRCLES
+=========================================*/
+
+.blur1,
+.blur2{
+position:fixed;
+border-radius:50%;
+filter:blur(90px);
+opacity:.25;
+z-index:-3;
+}
+
+.blur1{
+width:320px;
+height:320px;
+background:#ff00ff;
+top:-80px;
+left:-100px;
+animation:moveBlur1 10s infinite alternate;
+}
+
+.blur2{
+width:350px;
+height:350px;
+background:#6d5cff;
+bottom:-120px;
+right:-120px;
+animation:moveBlur2 12s infinite alternate;
+}
+
+@keyframes moveBlur1{
+from{transform:translateY(0);}
+to{transform:translateY(250px);}
+}
+
+@keyframes moveBlur2{
+from{transform:translateY(0);}
+to{transform:translateY(-250px);}
+}
+
+/*=========================================
+        FADE ANIMATION
+=========================================*/
+
+.fade{
+animation:fadeUp .9s ease;
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/*=========================================
+          SCROLLBAR
+=========================================*/
+
+::-webkit-scrollbar{
+width:8px;
+}
+
+::-webkit-scrollbar-track{
+background:#120021;
+}
+
+::-webkit-scrollbar-thumb{
+background:#ff4fd8;
+border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+background:#ff7be8;
+}
+
+/*=========================================
+      TEXT SELECTION
+=========================================*/
+
+::selection{
+background:#ff4fd8;
+color:white;
+}
+
+/*=========================================
+        MOBILE RESPONSIVE
+=========================================*/
+
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+padding:20px;
+}
+
+nav ul{
+margin-top:15px;
+gap:18px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero h1{
+font-size:38px;
+}
+
+.hero p{
+font-size:17px;
+line-height:30px;
+}
+
+.cards{
+padding:60px 20px;
+}
+
+.card{
+width:100%;
+}
+
+.timeline::before{
+left:20px;
+}
+
+.timeline-item{
+width:100%;
+left:0!important;
+padding-left:65px;
+}
+
+.timeline-item::before{
+left:0!important;
+right:auto;
+}
+
+.gallery{
+grid-template-columns:1fr;
+}
+
+.gallery img{
+height:250px;
+}
+
+.letter-card,
+.sorry-card,
+.message{
+padding:25px;
+}
+
+.letter-card h1,
+.sorry-card h1,
+.surprise h1{
+font-size:34px;
+}
+
+.music-btn{
+bottom:15px;
+right:15px;
+padding:12px 18px;
+font-size:14px;
+}
+
+footer{
+font-size:15px;
+padding:25px;
+}
+
+}
+/*=========================================
+             ABOUT PAGE
+=========================================*/
+
+.about-section{
+    padding:120px 8% 80px;
+}
+
+.about-title{
+    text-align:center;
+    font-size:55px;
+    color:#fff;
+    margin-bottom:20px;
+    text-shadow:0 0 20px #ff4fd8;
+}
+
+.about-subtitle{
+    max-width:850px;
+    margin:auto;
+    text-align:center;
+    color:#ddd;
+    font-size:18px;
+    line-height:35px;
+    margin-bottom:60px;
+}
+
+/* About Cards */
+
+.about-cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.about-card{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(20px);
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:25px;
+    padding:35px;
+    transition:.4s;
+    cursor:pointer;
+    overflow:hidden;
+    position:relative;
+}
+
+.about-card::before{
+    content:"";
+    position:absolute;
+    top:-100%;
+    left:-100%;
+    width:250%;
+    height:250%;
+    background:linear-gradient(
+    45deg,
+    transparent,
+    rgba(255,255,255,.15),
+    transparent
+    );
+    transform:rotate(35deg);
+    transition:.8s;
+}
+
+.about-card:hover::before{
+    left:100%;
+}
+
+.about-card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 0 35px rgba(255,0,255,.35);
+}
+
+.about-card h2{
+    color:#ff8ee8;
+    margin-bottom:18px;
+    font-size:28px;
+}
+
+.about-card p{
+    color:#eee;
+    line-height:30px;
+    font-size:17px;
+}
+
+/* Quote */
+
+.about-quote{
+    width:90%;
+    max-width:900px;
+    margin:80px auto;
+    padding:35px;
+    text-align:center;
+    border-radius:20px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(20px);
+    color:white;
+    font-size:24px;
+    font-style:italic;
+    box-shadow:0 0 20px rgba(255,0,255,.2);
+}
+
+/* Continue Button */
+
+.about-btn{
+    text-align:center;
+    margin-top:40px;
+}
+
+.about-btn button{
+    padding:15px 45px;
+    border:none;
+    border-radius:50px;
+    background:linear-gradient(45deg,#ff4fd8,#7b5cff);
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:.4s;
+}
+
+.about-btn button:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 30px rgba(255,0,255,.5);
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.about-title{
+    font-size:38px;
+}
+
+.about-subtitle{
+    font-size:16px;
+    line-height:28px;
+}
+
+.about-card{
+    padding:25px;
+}
+
+.about-card h2{
+    font-size:22px;
+}
+
+.about-card p{
+    font-size:16px;
+}
+
+.about-quote{
+    font-size:18px;
+    padding:25px;
+}
+
+.about-btn button{
+    width:100%;
+}
+
+}
+.message{
+display:none;
+margin-top:40px;
+padding:35px;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(20px);
+border-radius:25px;
+text-align:center;
+animation:popup .8s ease;
+box-shadow:0 0 30px rgba(255,0,255,.4);
+}
+
+.message h1{
+font-size:45px;
+color:#ff4fd8;
+text-shadow:0 0 20px #ff4fd8;
+margin-bottom:20px;
+}
+
+.message p{
+font-size:20px;
+line-height:35px;
+color:white;
+}
+
+@keyframes popup{
+
+0%{
+transform:scale(.3);
+opacity:0;
+}
+
+100%{
+transform:scale(1);
+opacity:1;
+}
+
+}
